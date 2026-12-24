@@ -1,88 +1,95 @@
-<h1 align="center"> Umer Ayub 👋</h1>
-<h3 align="center">Software Engineer | Frontend-Focused | React.js & TypeScript</h3>
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2AA198&height=200&section=header&text=Umer%20Ayub&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer&descAlignY=58&descSize=22" width="100%" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2AA198&center=true&vCenter=true&width=650&lines=Building+REST+APIs+that+scale;Crafting+responsive+web+%26+mobile+UIs;Node.js+%7C+Next.js+%7C+React+Native;Shipping+production+code+at+Techmixers" alt="Typing SVG" />
+
+<br/>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/umer-ayub-799b97299)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:umerayub8410@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/UMERAYUB8410)
+
+</div>
+
+---
+
+## 👋 About
+
+Software Engineer with hands-on experience building REST APIs, relational and document databases, and responsive interfaces. I'm currently at **Techmixers**, working on the backend of a production mobile app, and I take on freelance web projects on the side.
+
+- 💼 **Software Engineer** at Techmixers (Oct 2025 – Present)
+- 🌐 Freelance web developer, recently delivered a Next.js site for an automotive client
+- 🎓 BS Computer Science, DHA Suffa University (2022 – 2026)
+- 🔭 Final Year Project: **[DreamSketch AI](https://github.com/UMERAYUB8410/dreamsketch-ai-P27F25-)**
+- 🌱 Deepening full-stack skills with Node.js, Express, and MongoDB
+
+---
+
+## 🛠️ Skills
+
+| Backend | Frontend | Data & Security | Tools |
+|---|---|---|---|
+| Node.js, Express | React, Next.js | MySQL, MongoDB | Git, GitHub |
+| PHP, Laravel | React Native | Schema design, indexing | Postman, Vercel |
+| REST APIs, JWT | TypeScript, Tailwind | Query optimization | Figma, npm |
+| Role-based access | JavaScript (ES6+) | Input validation, rate limiting | VS Code, Chrome DevTools |
+
+---
+
+## 🚀 Featured Project
+
+<table>
+<tr>
+<td>
+
+### [DreamSketch AI](https://github.com/UMERAYUB8410/dreamsketch-ai-P27F25-)
+
+An AI-powered design and drawing assistant that turns rough sketches and ideas into refined visuals.
+
+**Built with:** React, Node.js, AI integration
+**Type:** BS-CS Final Year Project
+
+</td>
+</tr>
+</table>
+
+---
+
+## 💼 Experience
+
+**Software Engineer, Techmixers** · *Oct 2025 – Present*
+- Build and maintain REST API endpoints in Node.js and PHP for a production mobile app
+- Design database schemas, write efficient queries, and add indexes
+- Implement authentication, role-based access, and request validation on write endpoints
+- Profile and optimize slow endpoints, reducing redundant database calls
+
+**Freelance Web Developer, Motor Teknika (Remote)** · *Oct 2026 – Dec 2026*
+- Built a responsive Next.js and TypeScript site from Figma, with interactive product cards, a pricing section, and a demo booking calendar
+
+**Software Engineer Intern, Techmixers** · *Aug 2025 – Oct 2025*
+- Integrated REST APIs into app features, tested endpoints in Postman, and fixed bugs in an Agile team
+
+---
+
+## 🎓 Certifications
+
+- **Databases and SQL for Data Science with Python**, Coursera (2024)
+- **Responsive Web Design**, freeCodeCamp (2025)
+
+---
+
+## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2AA198&center=true&vCenter=true&width=600&lines=Software+Engineer;React.js+%7C+TypeScript+%7C+Node.js;BS-CS+Student+at+DHA+Suffa+University;Learning+in+Public%2C+One+Commit+at+a+Time" alt="Typing SVG" />
+  <img src="https://github-readme-stats.vercel.app/api?username=UMERAYUB8410&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=UMERAYUB8410&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
 </p>
 
 ---
 
-### 🚀 About Me
+<div align="center">
 
-- 🎓 BS-CS student at **DHA Suffa University**, Karachi, Pakistan (Expected 2026)
-- 💻 Mobile Developer Intern at **Techmixers** — built UI screens with React Native and integrated REST APIs
-- 🔭 Currently building **DreamSketch AI**, an AI-powered design and drawing assistant, as my Final Year Project
-- 🌱 Expanding into full-stack development with Node.js, Express, and MongoDB/MySQL
-- 💼 Open to **freelance frontend work** — check out my [Upwork profile](YOUR_UPWORK_URL)
-- 📫 Reach me at: **umerayub8410@gmail.com**
+⭐ Thanks for stopping by! Feel free to explore my repos.
 
----
-
-### 🛠️ Tech Stack
-
-<p align="left">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
-</p>
-
----
-
-### 📌 Featured Project
-
-**[DreamSketch AI](https://github.com/UMERAYUB8410/dreamsketch-ai-P27F25-)** — my Final Year Project
-An AI-powered design and drawing assistant that helps turn ideas and rough sketches into refined visuals. Built as part of my BS-CS FYP at DHA Suffa University.
-
-> Note: FypprojectMAIN is the same project — consider archiving/renaming it or merging its code into the `dreamsketch-ai-P27F25-` repo so you're not showing two separate listings for one project.
-
----
-
-### 💼 Experience
-
-**Mobile Developer Intern — Techmixers** (Aug 2025 – Oct 2025)
-Built and styled UI screens for a mobile app using React Native, integrated REST APIs, fixed bugs to improve stability, and collaborated in an Agile team with Git-based code reviews.
-
----
-
-### 🎓 Certifications
-
-- Databases and SQL for Data Science with Python — Coursera, 2024
-- Responsive Web Design — freeCodeCamp, 2025
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=UMERAYUB8410&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=UMERAYUB8410&theme=tokyonight&hide_border=true" width="48%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=UMERAYUB8410&layout=compact&theme=tokyonight&hide_border=true" width="50%" />
-</p>
-
----
-
-### 🌐 Connect With Me
-
-<p align="left">
-  <a href="https://linkedin.com/in/umer-ayub-799b97299"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="YOUR_UPWORK_URL"><img src="https://img.shields.io/badge/Upwork-6FDA44?style=for-the-badge&logo=upwork&logoColor=white" /></a>
-</p>
-
----
-
-<p align="center"><i>Thanks for stopping by! ⭐ Feel free to check out my repos.</i></p>
+</div>
